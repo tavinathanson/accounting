@@ -28,14 +28,14 @@ For secrets, create a separate private location (local file, password manager, e
 
 | File | Purpose |
 |------|---------|
-| `STATE.md` | Current facts |
-| `ENTITIES.md` | Legal entities and secret references |
-| `PROJECTS.md` | Projects and money flow |
-| `DEADLINES.md` | Recurring deadlines |
-| `DECISIONS.md` | Decision log with reasoning |
-| `UNKNOWN.md` | Things you need to figure out |
-| `NOTES.md` | Scratchpad |
-| `CLAUDE.md` | Instructions for AI assistants |
+| [STATE.md](STATE.md) | Current facts |
+| [ENTITIES.md](ENTITIES.md) | Legal entities and secret references |
+| [PROJECTS.md](PROJECTS.md) | Projects and money flow |
+| [DEADLINES.md](DEADLINES.md) | Recurring deadlines |
+| [DECISIONS.md](DECISIONS.md) | Decision log with reasoning |
+| [UNKNOWN.md](UNKNOWN.md) | Things you need to figure out |
+| [NOTES.md](NOTES.md) | Scratchpad |
+| [CLAUDE.md](CLAUDE.md) | Instructions for AI assistants |
 
 ---
 
