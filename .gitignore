@@ -1,0 +1,20 @@
+# Secrets directory (should be outside repo anyway)
+accounting.secrets/
+secrets
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Python (if using calculation helpers)
+__pycache__/
+*.pyc
+.venv/
+venv/
