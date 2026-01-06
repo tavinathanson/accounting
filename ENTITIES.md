@@ -6,30 +6,27 @@ See UNKNOWN.md for open questions.
 
 ---
 
-## Example Company LLC
+## [Your Company]
 
 ### Confirmed facts
 - [State] LLC, incorporated [Year]
 - Entity type for tax purposes: [LLC / S-corp / etc.]
-- One owner / Multiple owners
-- Business checking via [Bank]
 - [Any other confirmed facts]
 
 ### Referenced secrets
 | Variable | Description |
 |----------|-------------|
-| `EXAMPLE_EIN` | Federal Employer Identification Number |
-| `EXAMPLE_STATE_ID` | State entity ID |
-| `EXAMPLE_BANK_ACCOUNT` | Business checking account number |
+| `COMPANY_EIN` | Federal Employer Identification Number |
+| `COMPANY_STATE_ID` | State entity ID |
+| `COMPANY_BANK_ACCOUNT` | Business checking account number |
 
 ---
 
-## My sole proprietorship
+## Sole proprietorship (if applicable)
 
 ### Confirmed facts
-- Operates under personal SSN (no separate EIN)
+- Operates under: [SSN or EIN]
 - Used for: [activities]
-- Uses personal accounts (no dedicated business accounts)
 
 ### Referenced secrets
 | Variable | Description |

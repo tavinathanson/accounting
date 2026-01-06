@@ -10,9 +10,9 @@ If something is not confirmed, it does not belong here. Put it in UNKNOWN.md ins
 
 <!-- List your legal entities here -->
 
-### Example Company LLC
+### [Your Company]
 - State of incorporation: [State]
-- Entity type: LLC / S-corp / C-corp / Sole prop
+- Entity type: [LLC / S-corp / C-corp / Sole prop]
 - Current status: Active
 
 ### Personal
@@ -25,7 +25,7 @@ If something is not confirmed, it does not belong here. Put it in UNKNOWN.md ins
 
 <!-- What are you working on? Which entity operates each? -->
 
-- Project A: operates under Example Company LLC
+- Project A: operates under [Your Company]
 - Side project B: operates as sole prop
 
 ---
@@ -43,8 +43,8 @@ If something is not confirmed, it does not belong here. Put it in UNKNOWN.md ins
 
 <!-- Where do you bank? No account numbers. Just which institutions. -->
 
-### Example Company LLC
-- Checking: [Bank name]
+### [Your Company]
+- Checking: [Bank]
 - Credit card: [Card issuer]
 
 ### Personal

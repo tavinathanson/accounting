@@ -20,7 +20,7 @@ Active / Pre-revenue / Inactive
 - What entity receives the revenue?
 
 ### Operating entity
-Example Company LLC
+[Your Company]
 
 ---
 

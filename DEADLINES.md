@@ -1,8 +1,6 @@
 # DEADLINES
 
-Recurring deadline rules. Use cautious language: "typically", "if applicable", "expected".
-
-For year-specific filing status, consider creating a separate FILINGS-YYYY.md file.
+Recurring deadline rules. For year-specific filing status, consider creating a separate FILINGS-YYYY.md file.
 
 ---
 
@@ -13,9 +11,10 @@ For year-specific filing status, consider creating a separate FILINGS-YYYY.md fi
 - Extension available: 6 months (to October 15)
 
 ### Business returns (if applicable)
-- S-corp (Form 1120-S): typically March 15
-- Partnership (Form 1065): typically March 15
-- C-corp (Form 1120): typically April 15
+- Sole prop: Schedule C with your 1040 (April 15)
+- Partnership (Form 1065): March 15
+- S-corp (Form 1120-S): March 15
+- C-corp (Form 1120): April 15
 
 ### Estimated tax payments
 - Typically due: April 15, June 15, September 15, January 15
@@ -44,4 +43,4 @@ For year-specific filing status, consider creating a separate FILINGS-YYYY.md fi
 
 ---
 
-*Use cautious language. Confirm all deadlines with official sources or a tax professional before relying on them.*
+*Confirm deadlines with official sources or a tax professional.*

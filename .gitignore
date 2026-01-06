@@ -1,6 +1,6 @@
-# Secrets directory (should be outside repo anyway)
-accounting.secrets/
+# Secrets (should not be in repo anyway)
 secrets
+*.secrets
 
 # OS files
 .DS_Store
